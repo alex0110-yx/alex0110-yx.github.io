@@ -2,14 +2,64 @@
  * Custom Embodied AI Showcase, Video Lightbox, Prior Research & Architecture UI
  ******************************************************************************/
 
-/* Profile refinement */
-.post .profile {
+/* Intro: photo sits beside the bio, then the page goes full width */
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 1.5rem 2rem;
+  align-items: start;
+  margin: 0.2rem 0 2rem;
+}
+
+.about-hero-copy {
+  min-width: 0;
+
+  p {
+    margin-bottom: 0.8rem;
+    line-height: 1.65;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.about-hero-photo {
+  float: none;
+  width: auto;
+  margin: 0;
+
+  figure,
+  picture,
   img {
-    border-radius: 12px !important;
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  img {
+    aspect-ratio: 4 / 5;
+    height: auto;
+    object-fit: cover;
+    object-position: center 18%;
+    border-radius: 12px;
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
     border: 1px solid var(--global-divider-color);
   }
+}
 
+@media (max-width: 680px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-photo {
+    max-width: 210px;
+  }
+}
+
+/* Profile refinement */
+.post .profile {
   .more-info {
     margin-top: 0.75rem;
     font-size: 0.85rem;
@@ -97,6 +147,84 @@ html[data-theme="dark"] .highlight-tag {
     &:hover {
       text-decoration: underline;
     }
+  }
+}
+
+/* Recent Projects: poster on the left, text on the right, full content width */
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.recent-item {
+  display: grid;
+  grid-template-columns: minmax(220px, 46%) minmax(0, 1fr);
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  overflow: hidden;
+
+  .demo-media {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 196px;
+  }
+
+  .demo-body {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .recent-item {
+    grid-template-columns: 1fr;
+
+    .demo-media {
+      aspect-ratio: 16 / 9;
+      min-height: 0;
+    }
+  }
+}
+
+.projects-lead {
+  margin: 0 0 1.1rem;
+  color: var(--global-text-color-light);
+}
+
+.earlier-section {
+  margin-top: 1.6rem;
+}
+
+.earlier-work {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.earlier-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid var(--global-divider-color);
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+
+  span {
+    font-weight: 500;
+    font-size: 0.75rem;
+    color: var(--global-text-color-light);
+  }
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+    text-decoration: none;
   }
 }
 
