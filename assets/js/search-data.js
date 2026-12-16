@@ -18,14 +18,14 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "My recent projects aimed at commercialization",
+          description: "Core embodied AI systems and real-world robot manipulation projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "If you would like to download my resume, please click the PDF button on the right. Thanks very much!",
+          description: "Curriculum Vitae of Yixiang Jin (靳以翔) — Algorithm Engineer &amp; Ph.D. in Robotics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -52,35 +52,34 @@ ninja.data = [{
           window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
         
       },
-    },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "projects-robotic-picking-for-new-retail",
+    },{id: "projects-robotic-picking-for-new-retail",
           title: 'Robotic Picking for New Retail',
           description: "This project is designed for future unmanned supermarket pick-up.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
+            },},{id: "projects-whole-body-mobile-manipulation-wbc",
+          title: 'Whole-Body Mobile Manipulation (WBC)',
+          description: "Unified mobile UMI whole-body action representation and cross-embodiment WBC deployment achieving 100% end-to-end tableware tidying.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mobile_wbc_manipulation/";
+            },},{id: "projects-cross-embodiment-umi-amp-amp-accelerated-vla-post-training",
+          title: 'Cross-Embodiment UMI &amp;amp;amp; Accelerated VLA Post-Training',
+          description: "End-to-end wearable/mobile UMI data infrastructure, cross-embodiment retargeting, π0.5 + RECAP post-training, and 5× B-spline acceleration.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/umi_vla_acceleration/";
             },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+          window.open("mailto:%79%69%78%69%61%6E%67%30%31%31%30@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
+        id: 'social-github',
+        title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
+          window.open("https://github.com/alex0110-yx", "_blank");
         },
       },{
         id: 'social-rss',
@@ -88,20 +87,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("/feed.xml", "_blank");
-        },
-      },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
         },
       },{
       id: 'light-theme',
