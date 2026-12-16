@@ -1,0 +1,27 @@
+- title: BiDexVLA
+  clip: bidexvla
+  label: Humanoid grasping
+  description: A humanoid robot grasps objects with both hands.
+  link: Project
+  url: https://sevenfo.github.io/BiDexVLA/
+
+- title: RobotGPT
+  clip: robotgpt
+  label: RA-L 2024
+  description: A robot arm stacks blocks and builds a small house.
+  link: Paper
+  url: https://arxiv.org/pdf/2312.01421
+
+- title: EHC-MM
+  clip: ehc-mm
+  label: ICRA 2025
+  description: Four approaches to coordinating a mobile base and arm during grasping.
+  link: Paper
+  url: https://arxiv.org/pdf/2409.08527
+
+- title: ASGrasp
+  clip: asgrasp
+  label: ICRA 2024
+  description: A robot grasps transparent objects alongside a visualization of grasp poses.
+  link: Project
+  url: https://pku-epic.github.io/ASGrasp/

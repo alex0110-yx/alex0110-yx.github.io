@@ -2,13 +2,18 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Two current embodied-AI systems, with the demo on the left and the write-up on the right.
+description: Recent embodied AI projects and earlier robotics research.
 nav: true
 nav_order: 3
 horizontal: false
 ---
 
-<p class="projects-lead">Two systems I am building now. Press the picture to play the demo, or open the write-up for the pipeline and numbers.</p>
+<section class="showcase-section" aria-labelledby="recent-projects">
+  <div class="showcase-section-head">
+    <h2 id="recent-projects">Recent Projects</h2>
+  </div>
+  {% include recent_projects.liquid %}
+</section>
 
-{% include recent_projects.liquid %}
+{% include earlier_work.liquid %}
 {% include demo_modal.liquid %}

@@ -4,6 +4,37 @@ document.addEventListener("DOMContentLoaded", function () {
   var modalTitle = document.getElementById("demoModalTitle");
   var modalCaption = document.getElementById("demoModalCaption");
 
+  // Keep the original GIF-like previews in view only. Native controls work
+  // independently of autoplay, including with reduced motion or data saver.
+  var previews = document.querySelectorAll(".prior-video");
+  if (
+    previews.length &&
+    "IntersectionObserver" in window &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+    !(navigator.connection && navigator.connection.saveData)
+  ) {
+    var resume = new WeakMap();
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var video = entry.target;
+        if (entry.isIntersecting) {
+          if (resume.get(video) === false) return;
+          resume.set(video, true);
+          video.play().catch(function () {
+            // The browser may require a tap to play.
+          });
+        } else if (resume.has(video)) {
+          // A manual pause should survive scrolling away and back.
+          resume.set(video, !video.paused);
+          video.pause();
+        }
+      });
+    });
+    previews.forEach(function (video) {
+      observer.observe(video);
+    });
+  }
+
   function openDemoModal(src, poster, title, caption) {
     if (!modal || !modalVideo || !src) return;
     modalTitle.textContent = title || "Demo Video";

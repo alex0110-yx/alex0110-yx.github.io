@@ -31,16 +31,6 @@ social: false
   {% include recent_projects.liquid %}
 </section>
 
-<section class="showcase-section earlier-section" aria-labelledby="earlier-work">
-  <div class="showcase-section-head">
-    <h2 id="earlier-work">Earlier work</h2>
-  </div>
-  <div class="earlier-work">
-    <a class="earlier-link" href="https://sevenfo.github.io/BiDexVLA/" target="_blank" rel="noopener noreferrer">BiDexVLA <span>humanoid grasping</span></a>
-    <a class="earlier-link" href="https://arxiv.org/pdf/2312.01421" target="_blank" rel="noopener noreferrer">RobotGPT <span>RA-L 2024</span></a>
-    <a class="earlier-link" href="https://arxiv.org/pdf/2409.08527" target="_blank" rel="noopener noreferrer">EHC-MM <span>ICRA 2025</span></a>
-    <a class="earlier-link" href="https://pku-epic.github.io/ASGrasp/" target="_blank" rel="noopener noreferrer">ASGrasp <span>ICRA 2024</span></a>
-  </div>
-</section>
+{% include earlier_work.liquid %}
 
 {% include demo_modal.liquid %}
