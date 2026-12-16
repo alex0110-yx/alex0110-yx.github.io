@@ -2,7 +2,7 @@
 layout: page
 title: Whole-Body Mobile Manipulation (WBC)
 description: Unified mobile UMI whole-body action representation and cross-embodiment WBC deployment achieving 100% end-to-end tableware tidying.
-img: assets/img/demos/mobile-wbc-dishrack.webp
+img: assets/img/demos/mobile-wbc-tableware.webp
 importance: 2
 category: embodied-ai
 related_publications: false
@@ -26,6 +26,19 @@ Real-world household tidying requires coordinated base locomotion, torso articul
   <div class="project-kpi-card">
     <div class="project-kpi-value">Multi-Robot</div>
     <div class="project-kpi-label">Policy reuse across heterogeneous wheeled dual-arm embodiments</div>
+  </div>
+</div>
+
+## Third-Person Tableware Clearing
+
+From a third-person camera, the wheeled dual-arm robot drives up to a dining table and clears mugs, bowls, spoons, and chopsticks into a bin. Base motion and both arms stay coordinated through whole-body control. Playback is 5&times;.
+
+<div class="project-video-card">
+  <video controls playsinline preload="none" poster="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}">
+    <source src="{{ '/assets/video/demos/mobile-wbc-tableware.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <div class="project-video-caption">
+    <strong>Third-person tableware clearing (5&times; playback):</strong> The mobile dual-arm robot picks mugs, bowls, and utensils off the dining table and places them in a bin.
   </div>
 </div>
 
