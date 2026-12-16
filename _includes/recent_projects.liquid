@@ -2,17 +2,21 @@
   <article class="recent-item">
     <button
       type="button"
-      class="demo-media"
+      class="demo-media demo-media-wide"
       data-demo-trigger
-      data-src="{{ '/assets/video/demos/bspline-5x-acceleration.mp4' | relative_url }}"
-      data-poster="{{ '/assets/img/demos/bspline-5x-acceleration.webp' | relative_url }}"
-      data-title="Hybrid Training and 5× B-Spline Policy Acceleration"
-      data-caption="Side-by-side 1×, 3×, and 5× B-spline policy rollouts. Execution drops from 1:54 to 0:45 without drops or jitter."
-      aria-label="Play UMI and VLA post-training demo"
+      data-src="{{ '/assets/video/demos/umi-cross-embodiment.mp4' | relative_url }}"
+      data-poster="{{ '/assets/img/demos/umi-cross-embodiment.webp' | relative_url }}"
+      data-title="Cross-Embodiment Universal Retargeting"
+      data-caption="Left, front, and right views of one demonstration, retargeted onto R1 Pro, Unitree G1, and OmniPicker."
+      aria-label="Play cross-embodiment retargeting demo"
     >
-      <img src="{{ '/assets/img/demos/bspline-5x-acceleration.webp' | relative_url }}" alt="B-spline policy at 1×, 3×, and 5× speed" loading="lazy">
+      <img
+        src="{{ '/assets/img/demos/umi-cross-embodiment.webp' | relative_url }}"
+        alt="Retargeting one demonstration onto R1 Pro, Unitree G1, and OmniPicker"
+        loading="lazy"
+      >
       <span class="demo-badge-cat">UMI · VLA</span>
-      <span class="demo-badge-meta">5× · 2:03</span>
+      <span class="demo-badge-meta">30 FPS · 0:14</span>
       <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
     </button>
     <div class="demo-body">
@@ -20,8 +24,7 @@
         <a href="{{ '/projects/umi_vla_acceleration/' | relative_url }}">Cross-Embodiment UMI &amp; VLA Post-Training</a>
       </h3>
       <p class="demo-desc">
-        Wearable UMI collection, one action representation across four robots, and π<sub>0.5</sub> + RECAP post-training with a 5× faster B-spline
-        policy.
+        One demonstration retargeted onto R1 Pro, Unitree G1, and OmniPicker, then π<sub>0.5</sub> + RECAP post-training with a 5× B-spline policy.
       </p>
       <div class="demo-metrics">
         <span class="demo-metric">96% seen / 80% unseen</span>
@@ -33,10 +36,10 @@
           type="button"
           class="demo-watch-link"
           data-demo-trigger
-          data-src="{{ '/assets/video/demos/bspline-5x-acceleration.mp4' | relative_url }}"
-          data-poster="{{ '/assets/img/demos/bspline-5x-acceleration.webp' | relative_url }}"
-          data-title="Hybrid Training and 5× B-Spline Policy Acceleration"
-          data-caption="Side-by-side 1×, 3×, and 5× B-spline policy rollouts. Execution drops from 1:54 to 0:45 without drops or jitter."
+          data-src="{{ '/assets/video/demos/umi-cross-embodiment.mp4' | relative_url }}"
+          data-poster="{{ '/assets/img/demos/umi-cross-embodiment.webp' | relative_url }}"
+          data-title="Cross-Embodiment Universal Retargeting"
+          data-caption="Left, front, and right views of one demonstration, retargeted onto R1 Pro, Unitree G1, and OmniPicker."
         >
           <i class="fa-solid fa-circle-play"></i> Watch demo
         </button>
