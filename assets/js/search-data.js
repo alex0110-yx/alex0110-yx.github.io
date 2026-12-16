@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "Core embodied AI systems and real-world robot manipulation projects.",
+          description: "Two current embodied-AI systems, with the demo on the left and the write-up on the right.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
