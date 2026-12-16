@@ -1,5 +1,12 @@
+{% assign english_url = page.url | remove_first: '/zh' %}
+{% assign chinese_url = english_url | prepend: '/zh' %}
+{% assign chinese_page = site.pages | where: 'url', chinese_url | first %}
+{% assign home_url = '/' %}
+{% if page.lang == 'zh-CN' %}
+  {% assign home_url = '/zh/' %}
+{% endif %}
 <!doctype html>
-<html lang="{{ site.lang }}">
+<html lang="{{ page.lang | default: site.lang }}">
   <!-- Head -->
   <head>
     {% if page.redirect %}
@@ -13,10 +20,14 @@
       <meta http-equiv="refresh" content="3; url={{ redirect }}">
     {% endif %}
     {% include head.liquid %}
+    {% if chinese_page %}
+      <link rel="alternate" hreflang="en" href="{{ english_url | absolute_url }}">
+      <link rel="alternate" hreflang="zh-CN" href="{{ chinese_url | absolute_url }}">
+    {% endif %}
   </head>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %} {% if page.layout == 'cv' %}cv-page{% endif %}">
     <!-- Header -->
     {% include header.liquid %}
 

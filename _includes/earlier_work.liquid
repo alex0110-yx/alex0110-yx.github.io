@@ -1,0 +1,49 @@
+<section class="showcase-section earlier-section" aria-labelledby="earlier-work">
+  <div class="showcase-section-head">
+    <h2 id="earlier-work">
+      {% if language == 'zh-CN' %}早期工作{% else %}Earlier work{% endif %}
+    </h2>
+  </div>
+  <div class="prior-grid">
+    {% for work in site.data.earlier_work %}
+      {% assign video_url = work.clip | prepend: '/assets/video/demos/' | append: '.mp4' | relative_url %}
+      {% assign link_text = work.link %}
+      {% assign label = work.label %}
+      {% assign description = work.description %}
+      {% if language == 'zh-CN' %}
+        {% assign label = work.label_zh | default: work.label %}
+        {% assign description = work.description_zh %}
+        {% if work.link == 'Project' %}
+          {% assign link_text = '项目' %}
+        {% else %}
+          {% assign link_text = '论文' %}
+        {% endif %}
+      {% endif %}
+      <article class="prior-card">
+        <video
+          class="prior-video"
+          controls
+          muted
+          playsinline
+          loop
+          preload="none"
+          aria-label="{{ work.title | escape }}: {{ description | escape }}"
+          poster="{{ work.clip | prepend: '/assets/img/demos/' | append: '.webp' | relative_url }}"
+          src="{{ video_url }}"
+        >
+          <a href="{{ video_url }}">
+            {%- if language == 'zh-CN' %}观看 {{ work.title }} 演示{% else %}Watch {{ work.title }} demo{% endif -%}
+          </a>
+        </video>
+        <div class="prior-info">
+          <h3 class="prior-title">{{ work.title }}</h3>
+          <span class="prior-venue">{{ label }}</span>
+          <a href="{{ work.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ work.title }} {{ link_text }}">
+            {{ link_text }}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>

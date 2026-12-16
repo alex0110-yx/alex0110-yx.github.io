@@ -2,20 +2,23 @@
 layout: default
 ---
 {% unless site.data.resume %}
+  {% assign cv_entries = site.data.cv %}
+  {% if page.lang == 'zh-CN' %}{% assign cv_entries = site.data.cv_zh %}{% endif %}
   <div class="post">
     <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
+      <div class="cv-actions">
         {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
+          <a class="cv-download" href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" download>
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+            {% if page.lang == 'zh-CN' %}下载中文 PDF{% else %}Download PDF{% endif %}
+          </a>
         {% endif %}
-      </h1>
+        <button type="button" class="cv-print" onclick="window.print()">
+          <i class="fa-solid fa-print" aria-hidden="true"></i>
+          {% if page.lang == 'zh-CN' %}打印网页{% else %}Print page{% endif %}
+        </button>
+      </div>
+      <h1 class="post-title">{{ page.title }}</h1>
       {% if page.description %}
         <p class="post-description">{{ page.description }}</p>
       {% endif %}
@@ -26,7 +29,7 @@ layout: default
         {% if page.image %}
           <img src="{{ page.image | prepend: 'assets/img/' | relative_url }}" alt=" ">
         {% endif %}
-        {% for entry in site.data.cv %}
+        {% for entry in cv_entries %}
           <a class="anchor" id="{{ entry.title }}"></a>
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>

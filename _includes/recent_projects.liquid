@@ -1,97 +1,53 @@
 <div class="recent-list">
-  <article class="recent-item">
-    <button
-      type="button"
-      class="demo-media demo-media-wide"
-      data-demo-trigger
-      data-src="{{ '/assets/video/demos/umi-cross-embodiment.mp4' | relative_url }}"
-      data-poster="{{ '/assets/img/demos/umi-cross-embodiment.webp' | relative_url }}"
-      data-title="Cross-Embodiment Universal Retargeting"
-      data-caption="Left, front, and right views of one demonstration, retargeted onto R1 Pro, Unitree G1, and OmniPicker."
-      aria-label="Play cross-embodiment retargeting demo"
-    >
-      <img
-        src="{{ '/assets/img/demos/umi-cross-embodiment.webp' | relative_url }}"
-        alt="Retargeting one demonstration onto R1 Pro, Unitree G1, and OmniPicker"
-        loading="lazy"
+  {% for project in site.data.recent_projects %}
+    {% assign copy = project[language] %}
+    {% assign detail = project_root | append: project.slug | append: '/' | relative_url %}
+    {% assign video = project.clip | prepend: '/assets/video/demos/' | append: '.mp4' | relative_url %}
+    {% assign poster = project.clip | prepend: '/assets/img/demos/' | append: '.webp' | relative_url %}
+    <article class="recent-item">
+      <button
+        type="button"
+        class="demo-media{% if project.wide %} demo-media-wide{% endif %}"
+        data-demo-trigger
+        data-src="{{ video }}"
+        data-poster="{{ poster }}"
+        data-title="{{ copy.demo | escape }}"
+        data-caption="{{ copy.caption | escape }}"
+        aria-label="{% if language == 'zh-CN' %}播放：{% else %}Play {% endif %}{{ copy.demo | escape }}"
       >
-      <span class="demo-badge-cat">UMI · VLA</span>
-      <span class="demo-badge-meta">30 FPS · 0:14</span>
-      <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
-    </button>
-    <div class="demo-body">
-      <h3 class="demo-title">
-        <a href="{{ '/projects/umi_vla_acceleration/' | relative_url }}">Cross-Embodiment UMI &amp; VLA Post-Training</a>
-      </h3>
-      <p class="demo-desc">
-        One demonstration retargeted onto R1 Pro, Unitree G1, and OmniPicker, then π<sub>0.5</sub> + RECAP post-training with a 5× B-spline policy.
-      </p>
-      <div class="demo-metrics">
-        <span class="demo-metric">96% seen / 80% unseen</span>
-        <span class="demo-metric">1:54 → 0:45</span>
-        <span class="demo-metric">~700h corpus</span>
+        <img src="{{ poster }}" alt="{{ copy.caption | escape }}" loading="lazy">
+        <span class="demo-badge-cat">{{ project.category }}</span>
+        <span class="demo-badge-meta">{{ copy.badge }}</span>
+        <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+      </button>
+      <div class="demo-body">
+        <h3 class="demo-title">
+          <a href="{{ detail }}">{{ copy.title | escape }}</a>
+        </h3>
+        <p class="demo-desc">{{ copy.summary }}</p>
+        <div class="demo-metrics">
+          {% for metric in copy.metrics %}
+            <span class="demo-metric">{{ metric }}</span>
+          {% endfor %}
+        </div>
+        <div class="demo-actions">
+          <button
+            type="button"
+            class="demo-watch-link"
+            data-demo-trigger
+            data-src="{{ video }}"
+            data-poster="{{ poster }}"
+            data-title="{{ copy.demo | escape }}"
+            data-caption="{{ copy.caption | escape }}"
+          >
+            <i class="fa-solid fa-circle-play"></i>
+            {% if language == 'zh-CN' %}观看演示{% else %}Watch demo{% endif %}
+          </button>
+          <a class="demo-detail-link" href="{{ detail }}">
+            {%- if language == 'zh-CN' %}项目详情{% else %}Read the project{% endif -%}
+          </a>
+        </div>
       </div>
-      <div class="demo-actions">
-        <button
-          type="button"
-          class="demo-watch-link"
-          data-demo-trigger
-          data-src="{{ '/assets/video/demos/umi-cross-embodiment.mp4' | relative_url }}"
-          data-poster="{{ '/assets/img/demos/umi-cross-embodiment.webp' | relative_url }}"
-          data-title="Cross-Embodiment Universal Retargeting"
-          data-caption="Left, front, and right views of one demonstration, retargeted onto R1 Pro, Unitree G1, and OmniPicker."
-        >
-          <i class="fa-solid fa-circle-play"></i> Watch demo
-        </button>
-        <a class="demo-detail-link" href="{{ '/projects/umi_vla_acceleration/' | relative_url }}">Read the project</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="recent-item">
-    <button
-      type="button"
-      class="demo-media"
-      data-demo-trigger
-      data-src="{{ '/assets/video/demos/mobile-wbc-tableware.mp4' | relative_url }}"
-      data-poster="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}"
-      data-title="Whole-Body Mobile Manipulation — Third-Person Tableware Clearing"
-      data-caption="Third-person view at 5× speed: a wheeled dual-arm robot clears mugs, bowls, and utensils from a dining table into a bin."
-      aria-label="Play whole-body mobile manipulation demo"
-    >
-      <img
-        src="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}"
-        alt="Third-person view of a robot clearing tableware"
-        loading="lazy"
-      >
-      <span class="demo-badge-cat">WBC · Mobile</span>
-      <span class="demo-badge-meta">3rd person · 5×</span>
-      <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
-    </button>
-    <div class="demo-body">
-      <h3 class="demo-title">
-        <a href="{{ '/projects/mobile_wbc_manipulation/' | relative_url }}">Whole-Body Mobile Manipulation</a>
-      </h3>
-      <p class="demo-desc">One mobile UMI policy reused across robots. Third-person dining-table clearing: mugs, bowls, and utensils into a bin.</p>
-      <div class="demo-metrics">
-        <span class="demo-metric">100% tableware</span>
-        <span class="demo-metric">~10 trajectories to transfer</span>
-        <span class="demo-metric">10 items / rollout</span>
-      </div>
-      <div class="demo-actions">
-        <button
-          type="button"
-          class="demo-watch-link"
-          data-demo-trigger
-          data-src="{{ '/assets/video/demos/mobile-wbc-tableware.mp4' | relative_url }}"
-          data-poster="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}"
-          data-title="Whole-Body Mobile Manipulation — Third-Person Tableware Clearing"
-          data-caption="Third-person view at 5× speed: a wheeled dual-arm robot clears mugs, bowls, and utensils from a dining table into a bin."
-        >
-          <i class="fa-solid fa-circle-play"></i> Watch demo
-        </button>
-        <a class="demo-detail-link" href="{{ '/projects/mobile_wbc_manipulation/' | relative_url }}">Read the project</a>
-      </div>
-    </div>
-  </article>
+    </article>
+  {% endfor %}
 </div>

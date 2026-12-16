@@ -3,8 +3,17 @@
   <div class="demo-modal-backdrop" data-demo-close></div>
   <div class="demo-modal-dialog">
     <div class="demo-modal-header">
-      <h3 id="demoModalTitle" class="demo-modal-title">Demo Video</h3>
-      <button type="button" class="demo-modal-close" aria-label="Close video" data-demo-close>&times;</button>
+      <h3 id="demoModalTitle" class="demo-modal-title">
+        {% if page.lang == 'zh-CN' %}演示视频{% else %}Demo Video{% endif %}
+      </h3>
+      <button
+        type="button"
+        class="demo-modal-close"
+        aria-label="{% if page.lang == 'zh-CN' %}关闭视频{% else %}Close video{% endif %}"
+        data-demo-close
+      >
+        &times;
+      </button>
     </div>
     <div class="demo-modal-video-wrap">
       <video id="demoModalVideo" class="demo-modal-video" controls playsinline preload="none"></video>

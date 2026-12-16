@@ -1,0 +1,19 @@
+{% assign language = page.lang | default: site.lang %}
+{% assign project_root = '/projects/' %}
+{% if language == 'zh-CN' %}{% assign project_root = '/zh/projects/' %}{% endif %}
+<section class="showcase-section" aria-labelledby="recent-projects">
+  <div class="showcase-section-head">
+    <h2 id="recent-projects">
+      {% if language == 'zh-CN' %}近期项目{% else %}Recent Projects{% endif %}
+    </h2>
+    {% if page.layout == 'about' %}
+      <a class="showcase-section-link" href="{{ project_root | relative_url }}">
+        {% if language == 'zh-CN' %}查看全部项目{% else %}Open project pages{% endif %}
+      </a>
+    {% endif %}
+  </div>
+  {% include recent_projects.liquid %}
+</section>
+
+{% include earlier_work.liquid %}
+{% include demo_modal.liquid %}
