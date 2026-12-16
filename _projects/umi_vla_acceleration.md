@@ -103,7 +103,7 @@ We developed ergonomic handheld and wearable mobile UMI rigs equipped with chest
     <source src="{{ '/assets/video/demos/umi-cross-embodiment.mp4' | relative_url }}" type="video/mp4">
   </video>
   <div class="project-video-caption">
-    <strong>Cross-Embodiment Universal Retargeting (30 FPS, Rerun):</strong> One human demonstration synchronously retargeted with 3D bimanual hand trajectories onto four distinct robot platforms: <em>R1 Pro</em>, <em>JD Robot</em>, <em>Unitree G1</em>, and <em>OmniPicker</em>.
+    <strong>Cross-Embodiment Universal Retargeting (30 FPS, Rerun):</strong> Left, front, and right views of one human demonstration, retargeted with 3D hand trajectories onto <em>R1 Pro</em>, <em>Unitree G1</em>, and <em>OmniPicker</em>.
   </div>
 </div>
 
