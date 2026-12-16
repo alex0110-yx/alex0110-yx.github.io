@@ -1,0 +1,112 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Yixiang Jin (靳以翔)
+    - name: Role
+      value: Algorithm Engineer / Ph.D. in Robotics
+    - name: Location
+      value: Chaoyang District, Beijing, China
+    - name: Email
+      value: yixiang0110@gmail.com
+    - name: Homepage
+      value: https://alex0110-yx.github.io
+    - name: GitHub
+      value: https://github.com/alex0110-yx
+    - name: Languages
+      value: Mandarin Chinese (Native), English (Fluent)
+
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: Algorithm Engineer
+      institution: JD Technology (京东科技)
+      year: 2025.09 - Present
+      location: Beijing, China
+      maindescription: End-to-end R&amp;D for desk, dining-table, and vanity tidying tasks from data infrastructure and VLA post-training to real-world multi-robot deployment, collaborating across data, control, and testing teams.
+      description:
+        - title: End-to-End Infrastructure &amp; UMI Data Foundation
+          contents:
+            - Architected the collection-training-inference-evaluation closed loop, unifying UMI and teleoperation schemas, model interfaces, and a human-in-the-loop correction flywheel.
+            - Developed handheld and wearable mobile UMI rigs deployed at production scale (10+ units, &gt;2,000 daily peak episodes, ~700 hours of household manipulation data) and delivered standardized real-world evaluation suites.
+        - title: VLA Post-Training &amp; Compute Acceleration
+          contents:
+            - Conducted &pi;<sub>0.5</sub> fine-tuning and RECAP offline RL combining UMI, teleoperation, and human-correction data, exploring KV-cache visual history memory; reached 96% single-object success on seen objects in novel layouts and 80% on unseen objects in desk tidying.
+            - Optimized distributed post-training on domestic AI accelerator clusters, compressing training time overhead from 3.58&times; to 1.58&times; relative to 8&times; H200 with zero accuracy loss.
+        - title: Whole-Body Mobile Manipulation &amp; Cross-Embodiment Deployment
+          contents:
+            - Designed a unified mobile UMI whole-body action representation integrated with Whole-Body Control (WBC), reusing a single policy across heterogeneous dual-arm mobile robots (100% end-to-end success on designated tableware tidying).
+            - Integrated Real-Time Chunking (RTC) and B-spline policies to achieve 5&times; execution acceleration (1:54 &rarr; 0:45) with smooth, stable trajectories.
+        - title: In-House Robot Transfer &amp; Key Deployments
+          contents:
+            - Established a "large-scale UMI + few-shot teleop (~10+ trajectories) + offline RL" transfer recipe on an in-house mobile humanoid supporting bimanual handovers, synchronized grasping, leftover-food judgment, and executive-level dense dining-table tidying (10 utensils per rollout), alongside early commercial retail stocking validation.
+
+    - title: Project Leader (PL)
+      institution: Samsung R&amp;D Institute China – Beijing (SRC-B)
+      year: 2025.02 - 2025.09
+      location: Beijing, China
+      description:
+        - Led R&amp;D of bimanual dexterous grasping VLA models (BiDexVLA) for humanoid robots, owning data collection, trajectory post-processing, policy training, and physical robot deployment.
+
+    - title: Robotics Algorithm Researcher
+      institution: Samsung R&amp;D Institute China – Beijing (SRC-B)
+      year: 2022.09 - 2025.02
+      location: Beijing, China
+      description:
+        - Proposed RobotGPT (first author, IEEE RA-L 2024, selected as a Most Followed Paper) in collaboration with Tsinghua University (Prof. Bin Fang, Prof. Fuchun Sun) and Prof. Jianwei Zhang, boosting average success across 8 manipulation tasks from 38.5% to 91.5%.
+        - Built large-scale robot grasping datasets combining real-world capture and simulation synthesis to support robotic foundation model training.
+
+    - title: Postdoctoral Research Assistant
+      institution: Department of Computer Science, University of Bristol
+      year: 2021.11 - 2022.04
+      location: Bristol, UK
+      description:
+        - Developed computer vision modules for UAV-based wind turbine blade defect inspection systems.
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Ph.D. in Robotics
+      institution: The University of Sheffield
+      year: 2018.09 - 2022.07
+      location: Sheffield, UK
+      description:
+        - Awarded the RAIN (Robotics and AI in Nuclear) project scholarship (&pound;57,000 over 3 years).
+
+    - title: M.Sc. in Advanced Control and Systems Engineering
+      institution: The University of Sheffield
+      year: 2017.09 - 2018.08
+      location: Sheffield, UK
+
+    - title: B.Eng. in Process Equipment and Control Engineering
+      institution: Beijing University of Chemical Technology
+      year: 2013.09 - 2017.07
+      location: Beijing, China
+
+- title: Selected Publications
+  type: time_table
+  contents:
+    - title: "What Foundation Models Can Bring for Robot Learning in Manipulation: A Survey"
+      year: 2026
+      institution: The International Journal of Robotics Research (IJRR) · Second Author
+    - title: "EHC-MM: Embodied Holistic Control for Mobile Manipulation"
+      year: 2025
+      institution: IEEE International Conference on Robotics and Automation (ICRA) · Second Author
+    - title: "RobotGPT: Robot Manipulation Learning From ChatGPT"
+      year: 2024
+      institution: IEEE Robotics and Automation Letters (RA-L) · First Author · Most Followed Paper
+    - title: "ASGrasp: Generalizable Transparent Object Reconstruction and 6-DoF Grasp Detection from RGB-D Active Stereo Camera"
+      year: 2024
+      institution: IEEE International Conference on Robotics and Automation (ICRA) · Third Author
+
+- title: Technical Skills
+  type: nested_list
+  contents:
+    - title: Research Areas
+      items:
+        - Robot Manipulation Learning, Vision-Language-Action (VLA) Models, Offline Reinforcement Learning
+        - Whole-Body Mobile Manipulation (WBC), Cross-Embodiment Transfer (UMI), Bimanual Dexterous Manipulation
+    - title: Engineering &amp; Simulation
+      items:
+        - Python, C++, PyTorch, JAX, ROS, Linux, Git
+        - MuJoCo, PyBullet, Isaac Sim, Rerun

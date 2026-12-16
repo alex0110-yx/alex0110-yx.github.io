@@ -1,9 +1,17 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"IJRR":
+  url: https://journals.sagepub.com/home/ijr
+  color: "#0f4c81"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ICRA":
+  url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
+  color: "#1b6ca8"
 
-"Vision":
-  color: "#009f36"
+"RA-L":
+  url: https://www.ieee-ras.org/publications/ra-l
+  color: "#2b5876"
+
+"ROBOVIS":
+  color: "#5c6b73"
+
+"ICAIA":
+  color: "#5c6b73"
