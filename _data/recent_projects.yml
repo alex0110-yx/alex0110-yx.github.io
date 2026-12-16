@@ -1,0 +1,36 @@
+- slug: umi_vla_acceleration
+  clip: umi-cross-embodiment
+  wide: true
+  category: UMI · VLA
+  en:
+    title: Cross-Embodiment UMI & VLA Post-Training
+    summary: One demonstration retargeted onto R1 Pro, Unitree G1, and OmniPicker, then π<sub>0.5</sub> + RECAP post-training with a 5× B-spline policy.
+    metrics: ["96% seen / 80% unseen", "1:54 → 0:45", "~700h corpus"]
+    demo: Cross-Embodiment Universal Retargeting
+    caption: Left, front, and right views of one demonstration, retargeted onto R1 Pro, Unitree G1, and OmniPicker.
+    badge: 30 FPS · 0:14
+  zh-CN:
+    title: 跨本体 UMI 与 VLA 后训练
+    summary: 将同一段人类示范映射到三种机器人，结合 π<sub>0.5</sub> 微调、RECAP 离线强化学习和 B 样条轨迹加速，提升桌面整理效率。
+    metrics: ["已见物体 96% / 未见物体 80%", "1:54 → 0:45", "约 700 小时数据"]
+    demo: 跨本体动作重定向
+    caption: 上排是左、前、右三路相机画面，下排是 R1 Pro、Unitree G1 和 OmniPicker 同步执行的动作及双手轨迹。
+    badge: 30 帧/秒 · 0:14
+
+- slug: mobile_wbc_manipulation
+  clip: mobile-wbc-tableware
+  category: WBC
+  en:
+    title: Whole-Body Mobile Manipulation
+    summary: "One mobile UMI policy reused across robots. Third-person dining-table clearing: mugs, bowls, and utensils into a bin."
+    metrics: ["100% tableware", "~10 trajectories to transfer", "10 items / rollout"]
+    demo: Whole-Body Mobile Manipulation — Third-Person Tableware Clearing
+    caption: "Third-person view at 5× speed: a wheeled dual-arm robot clears mugs, bowls, and utensils from a dining table into a bin."
+    badge: 3rd person · 5×
+  zh-CN:
+    title: 全身移动操作（WBC）
+    summary: 通过全身控制协调移动底盘与双臂，让不同机器人复用同一套操作策略。演示中，机器人将杯子、碗和餐具逐一收进筐里。
+    metrics: ["指定餐具整理任务成功率 100%", "约 10 条迁移轨迹", "单次收纳 10 件"]
+    demo: 全身移动操作 · 第三视角餐具收纳
+    caption: 从第三视角观察轮式双臂机器人如何移动、抓取并收纳桌上的杯碗和餐具。视频为 5 倍速播放。
+    badge: 第三视角 · 5 倍速

@@ -2,8 +2,16 @@
 layout: default
 ---
 {% unless site.data.resume %}
+  {% assign cv_entries = site.data.cv %}
+  {% if page.lang == 'zh-CN' %}{% assign cv_entries = site.data.cv_zh %}{% endif %}
   <div class="post">
     <header class="post-header">
+      {% unless page.cv_pdf %}
+        <button type="button" class="cv-print" onclick="window.print()">
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          {% if page.lang == 'zh-CN' %}打印 / 另存为 PDF{% else %}Print / Save as PDF{% endif %}
+        </button>
+      {% endunless %}
       <h1 class="post-title">
         {{ page.title }}
         {% if page.cv_pdf %}
@@ -26,7 +34,7 @@ layout: default
         {% if page.image %}
           <img src="{{ page.image | prepend: 'assets/img/' | relative_url }}" alt=" ">
         {% endif %}
-        {% for entry in site.data.cv %}
+        {% for entry in cv_entries %}
           <a class="anchor" id="{{ entry.title }}"></a>
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>

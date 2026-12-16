@@ -1,7 +1,9 @@
 - title: BiDexVLA
   clip: bidexvla
   label: Humanoid grasping
+  label_zh: 人形机器人双手抓取
   description: A humanoid robot grasps objects with both hands.
+  description_zh: 人形机器人用双手抓取物品。
   link: Project
   url: https://sevenfo.github.io/BiDexVLA/
 
@@ -9,6 +11,7 @@
   clip: robotgpt
   label: RA-L 2024
   description: A robot arm stacks blocks and builds a small house.
+  description_zh: 机械臂堆叠积木，搭建小屋。
   link: Paper
   url: https://arxiv.org/pdf/2312.01421
 
@@ -16,6 +19,7 @@
   clip: ehc-mm
   label: ICRA 2025
   description: Four approaches to coordinating a mobile base and arm during grasping.
+  description_zh: 对比抓取时移动底盘与机械臂的四种协同控制方法。
   link: Paper
   url: https://arxiv.org/pdf/2409.08527
 
@@ -23,5 +27,6 @@
   clip: asgrasp
   label: ICRA 2024
   description: A robot grasps transparent objects alongside a visualization of grasp poses.
+  description_zh: 展示透明物体的抓取位姿和实机抓取过程。
   link: Project
   url: https://pku-epic.github.io/ASGrasp/

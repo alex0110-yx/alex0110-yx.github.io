@@ -2,6 +2,51 @@
  * Custom Embodied AI Showcase, Video Lightbox, Prior Research & Architecture UI
  ******************************************************************************/
 
+.language-switch {
+  display: inline-block;
+  margin-left: 0.6rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  white-space: nowrap;
+
+  &:hover,
+  &:focus {
+    border-color: currentColor;
+    text-decoration: none;
+  }
+}
+
+.search-shortcuts {
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+  border-top: 1px solid var(--global-divider-color);
+}
+
+html[lang="zh-CN"] {
+  body {
+    font-family: Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  }
+
+  .about-hero-copy p,
+  .post article > p,
+  .demo-desc {
+    line-height: 1.8;
+  }
+
+  .post-title span[lang="en"] {
+    font-size: 0.65em;
+    color: var(--global-text-color-light);
+  }
+
+  .about-hero-copy a {
+    white-space: nowrap;
+  }
+}
+
 /* Intro: photo sits beside the bio, then the page goes full width */
 .about-hero {
   display: grid;
@@ -172,6 +217,7 @@ html[data-theme="dark"] .highlight-tag {
   }
 
   .demo-media-wide {
+    align-self: center;
     aspect-ratio: 1280 / 450;
     height: auto;
     min-height: 0;
@@ -179,6 +225,10 @@ html[data-theme="dark"] .highlight-tag {
 
   .demo-body {
     justify-content: center;
+  }
+
+  .demo-desc {
+    flex: none;
   }
 }
 

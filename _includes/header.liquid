@@ -2,9 +2,11 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% if page.permalink != '/' %}
-        <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
-          {% if site.title == 'blank' %}
+      {% if page.url != home_url %}
+        <a class="navbar-brand title font-weight-lighter" href="{{ home_url | relative_url }}">
+          {% if page.lang == 'zh-CN' %}
+            <strong>靳以翔</strong>
+          {% elsif site.title == 'blank' %}
             {% if site.first_name %}
               <span class="font-weight-bold">
                 {{- site.first_name -}}
@@ -24,6 +26,15 @@
         <!-- Social Icons -->
         <div class="navbar-brand social">{% include social.liquid %}</div>
       {% endif %}
+      {% if chinese_page %}
+        {% if page.lang == 'zh-CN' %}
+          <a class="language-switch order-sm-last" href="{{ english_url | relative_url }}" hreflang="en" lang="en">English</a>
+        {% else %}
+          <a class="language-switch order-sm-last" href="{{ chinese_url | relative_url }}" hreflang="zh-CN" lang="zh-CN">中文</a>
+        {% endif %}
+      {% endif %}
+      {% assign toggle_label = 'Toggle navigation' %}
+      {% if page.lang == 'zh-CN' %}{% assign toggle_label = '展开或收起导航' %}{% endif %}
       <!-- Navbar Toggle -->
       <button
         class="navbar-toggler collapsed ml-auto"
@@ -32,9 +43,9 @@
         data-target="#navbarNav"
         aria-controls="navbarNav"
         aria-expanded="false"
-        aria-label="Toggle navigation"
+        aria-label="{{ toggle_label }}"
       >
-        <span class="sr-only">Toggle navigation</span>
+        <span class="sr-only">{{ toggle_label }}</span>
         <span class="icon-bar top-bar"></span>
         <span class="icon-bar middle-bar"></span>
         <span class="icon-bar bottom-bar"></span>
@@ -42,17 +53,18 @@
 
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
-          {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
-          {% endfor %}
+          {% assign home = site.pages | where: 'url', home_url | first %}
 
           <!-- About -->
-          <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/' | relative_url }}">
-              {{- about_title }}
-              {% if page.permalink == '/' %}
-                <span class="sr-only">(current)</span>
+          <li class="nav-item {% if page.url == home_url %}active{% endif %}">
+            <a
+              class="nav-link"
+              href="{{ home_url | relative_url }}"
+              {% if page.url == home_url %}
+                aria-current="page"
               {% endif %}
+            >
+              {{- home.title }}
             </a>
           </li>
 
@@ -98,20 +110,29 @@
                   </div>
                 </li>
               {% else %}
-                {% assign parent_link = p.permalink | remove: 'index.html' %}
+                {% assign nav_page = p %}
+                {% if page.lang == 'zh-CN' %}
+                  {% assign translated_url = p.url | prepend: '/zh' %}
+                  {% assign nav_page = site.pages | where: 'url', translated_url | first %}
+                  {% unless nav_page %}{% continue %}{% endunless %}
+                {% endif %}
+                {% assign parent_link = nav_page.permalink | remove: 'index.html' %}
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
                   {%- elsif p.permalink contains '/blog/' -%}
                     {%- assign url = '/blog/' -%}
                   {%- else -%}
-                    {%- assign url = p.url -%}
+                    {%- assign url = nav_page.url -%}
                   {%- endif %}
-                  <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
-                    {% if page.url contains p.url %}
-                      <span class="sr-only">(current)</span>
+                  <a
+                    class="nav-link"
+                    href="{{ url | relative_url }}"
+                    {% if page.url == url %}
+                      aria-current="page"
                     {% endif %}
+                  >
+                    {{- nav_page.title }}
                   </a>
                 </li>
               {% endif %}
@@ -120,7 +141,7 @@
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
-              <button id="search-toggle" title="Search" onclick="openSearchModal()">
+              <button id="search-toggle" title="{% if page.lang == 'zh-CN' %}搜索{% else %}Search{% endif %}" onclick="openSearchModal()">
                 <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
               </button>
             </li>
@@ -128,7 +149,7 @@
           {% if site.enable_darkmode %}
             <!-- Toogle theme mode -->
             <li class="toggle-container">
-              <button id="light-toggle" title="Change theme">
+              <button id="light-toggle" title="{% if page.lang == 'zh-CN' %}切换主题{% else %}Change theme{% endif %}">
                 <i class="ti ti-sun-moon" id="light-toggle-system"></i>
                 <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
                 <i class="ti ti-sun-filled" id="light-toggle-light"></i>
