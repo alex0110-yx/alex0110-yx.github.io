@@ -4,7 +4,7 @@ permalink: /cv/
 title: cv
 nav: true
 nav_order: 5
-cv_pdf: resume_yixiang.pdf # you can also use external links here
-description: If you would like to download my resume, please click the PDF button on the right. Thanks very much!
-image: resume_yixiang_page-0001.jpg
+description: Curriculum Vitae of Yixiang Jin (靳以翔) — Embodied AI Algorithm Lead & Ph.D. in Robotics.
+toc:
+  sidebar: left
 ---
