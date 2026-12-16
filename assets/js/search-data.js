@@ -18,52 +18,25 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "Two current embodied-AI systems, with the demo on the left and the write-up on the right.",
+          description: "Recent embodied AI projects and earlier robotics research.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "nav-cv",
-          title: "cv",
-          description: "Curriculum Vitae of Yixiang Jin (靳以翔) — Algorithm Engineer &amp; Ph.D. in Robotics.",
+          title: "CV",
+          description: "Curriculum Vitae of Yixiang Jin (靳以翔) — Algorithm Engineer \u0026 Ph.D. in Robotics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-      
-        title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-        
-      },
-    },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-      
-        title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-        
-      },
-    },{id: "projects-robotic-picking-for-new-retail",
-          title: 'Robotic Picking for New Retail',
-          description: "This project is designed for future unmanned supermarket pick-up.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-whole-body-mobile-manipulation-wbc",
-          title: 'Whole-Body Mobile Manipulation (WBC)',
+        },{id: "projects-whole-body-mobile-manipulation-wbc",
+          title: "Whole-Body Mobile Manipulation (WBC)",
           description: "Unified mobile UMI whole-body action representation and cross-embodiment WBC deployment achieving 100% end-to-end tableware tidying.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mobile_wbc_manipulation/";
-            },},{id: "projects-cross-embodiment-umi-amp-amp-accelerated-vla-post-training",
-          title: 'Cross-Embodiment UMI &amp;amp;amp; Accelerated VLA Post-Training',
+            },},{id: "projects-cross-embodiment-umi-accelerated-vla-post-training",
+          title: "Cross-Embodiment UMI \u0026 Accelerated VLA Post-Training",
           description: "End-to-end wearable/mobile UMI data infrastructure, cross-embodiment retargeting, π0.5 + RECAP post-training, and 5× B-spline acceleration.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/umi_vla_acceleration/";
