@@ -2,17 +2,13 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Core embodied AI systems and real-world robot manipulation projects.
+description: Two current embodied-AI systems, with the demo on the left and the write-up on the right.
 nav: true
 nav_order: 3
 horizontal: false
 ---
 
-<div class="projects">
-  {% assign featured_projects = site.projects | where: "category", "embodied-ai" | sort: "importance" %}
-  <div class="row row-cols-1 row-cols-md-2">
-    {% for project in featured_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-</div>
+<p class="projects-lead">Two systems I am building now. Press the picture to play the demo, or open the write-up for the pipeline and numbers.</p>
+
+{% include recent_projects.liquid %}
+{% include demo_modal.liquid %}
