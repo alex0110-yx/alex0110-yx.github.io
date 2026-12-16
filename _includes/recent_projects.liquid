@@ -46,27 +46,49 @@
   </article>
 
   <article class="recent-item">
-    <button
-      type="button"
-      class="demo-media"
-      data-demo-trigger
-      data-src="{{ '/assets/video/demos/mobile-wbc-dishrack.mp4' | relative_url }}"
-      data-poster="{{ '/assets/img/demos/mobile-wbc-dishrack.webp' | relative_url }}"
-      data-title="Whole-Body Mobile Manipulation — Dish-Rack Loading"
-      data-caption="Three synchronized views at 4× speed: bowls and plates slotted into a wire rack, utensils into the caddy, and a mug flipped 180° onto a peg."
-      aria-label="Play whole-body mobile manipulation demo"
-    >
-      <img src="{{ '/assets/img/demos/mobile-wbc-dishrack.webp' | relative_url }}" alt="Three-view dish-rack loading" loading="lazy">
-      <span class="demo-badge-cat">WBC · Mobile</span>
-      <span class="demo-badge-meta">3 views · 0:20</span>
-      <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
-    </button>
+    <div class="recent-media-stack">
+      <button
+        type="button"
+        class="demo-media"
+        data-demo-trigger
+        data-src="{{ '/assets/video/demos/mobile-wbc-tableware.mp4' | relative_url }}"
+        data-poster="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}"
+        data-title="Whole-Body Mobile Manipulation — Third-Person Tableware Clearing"
+        data-caption="Third-person view at 5× speed: a wheeled dual-arm robot clears mugs, bowls, and utensils from a dining table into a bin."
+        aria-label="Play third-person tableware clearing demo"
+      >
+        <img
+          src="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}"
+          alt="Third-person view of a robot clearing tableware"
+          loading="lazy"
+        >
+        <span class="demo-badge-cat">WBC · Mobile</span>
+        <span class="demo-badge-meta">3rd person · 5×</span>
+        <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+      </button>
+      <button
+        type="button"
+        class="demo-media"
+        data-demo-trigger
+        data-src="{{ '/assets/video/demos/mobile-wbc-dishrack.mp4' | relative_url }}"
+        data-poster="{{ '/assets/img/demos/mobile-wbc-dishrack.webp' | relative_url }}"
+        data-title="Whole-Body Mobile Manipulation — Dish-Rack Loading"
+        data-caption="Three synchronized views at 4× speed: bowls and plates slotted into a wire rack, utensils into the caddy, and a mug flipped 180° onto a peg."
+        aria-label="Play dish-rack loading demo"
+      >
+        <img src="{{ '/assets/img/demos/mobile-wbc-dishrack.webp' | relative_url }}" alt="Three-view dish-rack loading" loading="lazy">
+        <span class="demo-badge-cat">WBC · Mobile</span>
+        <span class="demo-badge-meta">3 views · 0:20</span>
+        <span class="demo-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+      </button>
+    </div>
     <div class="demo-body">
       <h3 class="demo-title">
         <a href="{{ '/projects/mobile_wbc_manipulation/' | relative_url }}">Whole-Body Mobile Manipulation</a>
       </h3>
       <p class="demo-desc">
-        One mobile UMI policy reused across robots. The highlight is fine dish-rack loading: narrow slots, utensil caddies, and an in-air mug flip.
+        One mobile UMI policy reused across robots. Third-person dining-table clearing into a bin, plus fine dish-rack loading with an in-air mug
+        flip.
       </p>
       <div class="demo-metrics">
         <span class="demo-metric">100% tableware</span>
@@ -78,10 +100,10 @@
           type="button"
           class="demo-watch-link"
           data-demo-trigger
-          data-src="{{ '/assets/video/demos/mobile-wbc-dishrack.mp4' | relative_url }}"
-          data-poster="{{ '/assets/img/demos/mobile-wbc-dishrack.webp' | relative_url }}"
-          data-title="Whole-Body Mobile Manipulation — Dish-Rack Loading"
-          data-caption="Three synchronized views at 4× speed: bowls and plates slotted into a wire rack, utensils into the caddy, and a mug flipped 180° onto a peg."
+          data-src="{{ '/assets/video/demos/mobile-wbc-tableware.mp4' | relative_url }}"
+          data-poster="{{ '/assets/img/demos/mobile-wbc-tableware.webp' | relative_url }}"
+          data-title="Whole-Body Mobile Manipulation — Third-Person Tableware Clearing"
+          data-caption="Third-person view at 5× speed: a wheeled dual-arm robot clears mugs, bowls, and utensils from a dining table into a bin."
         >
           <i class="fa-solid fa-circle-play"></i> Watch demo
         </button>
