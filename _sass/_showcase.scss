@@ -171,18 +171,6 @@ html[data-theme="dark"] .highlight-tag {
     min-height: 196px;
   }
 
-  .recent-media-stack {
-    display: flex;
-    flex-direction: column;
-
-    .demo-media {
-      flex: 1 1 auto;
-      height: auto;
-      min-height: 0;
-      aspect-ratio: 16 / 9;
-    }
-  }
-
   .demo-body {
     justify-content: center;
   }
