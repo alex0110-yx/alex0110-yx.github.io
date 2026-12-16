@@ -28,15 +28,15 @@
         - title: End-to-End Infrastructure &amp; UMI Data Foundation
           contents:
             - Architected the collection-training-inference-evaluation closed loop, unifying UMI and teleoperation schemas, model interfaces, and a human-in-the-loop correction flywheel.
-            - Developed handheld and wearable mobile UMI rigs deployed at production scale (10+ units, &gt;2,000 daily peak episodes, ~700 hours of household manipulation data) and delivered standardized real-world evaluation suites.
+            - Developed and deployed 10 handheld and wearable mobile UMI rigs (&gt;2,000 daily peak episodes, ~700 hours of household manipulation data) and delivered standardized real-world evaluation suites.
         - title: VLA Post-Training &amp; Compute Acceleration
           contents:
             - Conducted &pi;<sub>0.5</sub> fine-tuning and RECAP offline RL combining UMI, teleoperation, and human-correction data, exploring KV-cache visual history memory; reached 96% single-object success on seen objects in novel layouts and 80% on unseen objects in desk tidying.
-            - Optimized distributed post-training on domestic AI accelerator clusters, compressing training time overhead from 3.58&times; to 1.58&times; relative to 8&times; H200 with zero accuracy loss.
+            - Optimized distributed post-training on domestic AI accelerator clusters, cutting training time from 3.58&times; to 1.58&times; the 8&times; H200 baseline without reducing task success.
         - title: Whole-Body Mobile Manipulation &amp; Cross-Embodiment Deployment
           contents:
             - Designed a unified mobile UMI whole-body action representation integrated with Whole-Body Control (WBC), reusing a single policy across heterogeneous dual-arm mobile robots (100% end-to-end success on designated tableware tidying).
-            - Integrated Real-Time Chunking (RTC) and B-spline policies to achieve 5&times; execution acceleration (1:54 &rarr; 0:45) with smooth, stable trajectories.
+            - Integrated Real-Time Chunking (RTC) and B-spline policies for smooth, stable trajectories, cutting desk tidying time from 114 seconds at the 1&times; setting to 45 seconds at the 5&times; setting.
         - title: In-House Robot Transfer &amp; Key Deployments
           contents:
             - Established a "large-scale UMI + few-shot teleop (~10+ trajectories) + offline RL" transfer recipe on an in-house mobile humanoid supporting bimanual handovers, synchronized grasping, leftover-food judgment, and executive-level dense dining-table tidying (10 utensils per rollout), alongside early commercial retail stocking validation.
@@ -53,7 +53,7 @@
       year: 2022.09 - 2025.02
       location: Beijing, China
       description:
-        - Proposed RobotGPT (first author, IEEE RA-L 2024, selected as a Most Followed Paper) in collaboration with Tsinghua University (Prof. Bin Fang, Prof. Fuchun Sun) and Prof. Jianwei Zhang, boosting average success across 8 manipulation tasks from 38.5% to 91.5%.
+        - Proposed RobotGPT (first author, IEEE RA-L 2024, selected as a Most Followed Paper) with Prof. Bin Fang, Prof. Fuchun Sun and Prof. Jianwei Zhang. Validated on hardware and in simulation, raising average success across 8 simulated manipulation tasks from 38.5% to 91.5%.
         - Built large-scale robot grasping datasets combining real-world capture and simulation synthesis to support robotic foundation model training.
 
     - title: Postdoctoral Research Assistant

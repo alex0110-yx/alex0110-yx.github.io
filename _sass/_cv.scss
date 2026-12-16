@@ -2,8 +2,14 @@
  * CV shared styles
  *****************************/
 
-.cv-print {
+.cv-actions {
+  display: flex;
+  gap: 0.5rem;
   float: right;
+}
+
+.cv-download,
+.cv-print {
   padding: 0.5rem 0.8rem;
   border-radius: 0.45rem;
   color: var(--global-theme-color);
@@ -14,7 +20,36 @@
 
   &:hover,
   &:focus {
+    text-decoration: none;
     background: var(--global-code-bg-color);
+  }
+}
+
+.cv-download {
+  &,
+  &:hover,
+  &:focus {
+    color: var(--global-bg-color);
+    background: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .cv-page .post-header {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cv-actions {
+    order: 1;
+    flex-wrap: wrap;
+    margin-bottom: 0.5rem;
   }
 }
 
@@ -72,7 +107,7 @@
     > header,
     footer,
     .col-sm-3,
-    .cv-print,
+    .cv-actions,
     .post-title,
     i,
     .anchor {
