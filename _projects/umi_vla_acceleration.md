@@ -79,6 +79,7 @@ Rather than maintaining siloed pipelines for handheld data, teleoperation, and d
         <li>Regression tracking across checkpoints &amp; embodiments</li>
       </ul>
     </div>
+
   </div>
 
   <div class="arch-feedback-loop">

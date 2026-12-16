@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Embodied AI Algorithm Lead at JD Technology (京东科技) · Ph.D. in Robotics
+subtitle: Algorithm Engineer at JD Technology (京东科技) · Ph.D. in Robotics
 
 profile:
   align: right
@@ -18,7 +18,7 @@ selected_papers: true
 social: false
 ---
 
-I am **Yixiang Jin (靳以翔)**, an Embodied AI researcher and engineering leader focused on deploying generalizable robot manipulation systems in real-world environments. I currently serve as the **Embodied Manipulation &amp; Tidying Task Lead** at [**JD Technology (京东科技)**](https://www.jdt.com.cn/), where I lead end-to-end R&amp;D spanning wearable/mobile UMI data infrastructure, VLA post-training and offline RL, and whole-body mobile manipulation (WBC) across heterogeneous robot embodiments.
+I am **Yixiang Jin (靳以翔)**, an Embodied AI researcher and **Algorithm Engineer** focused on deploying generalizable robot manipulation systems in real-world environments. I currently work as an **Algorithm Engineer** at [**JD Technology (京东科技)**](https://www.jdt.com.cn/), working on end-to-end R&amp;D spanning wearable/mobile UMI data infrastructure, VLA post-training and offline RL, and whole-body mobile manipulation (WBC) across heterogeneous robot embodiments.
 
 Previously, I spent three years at [**Samsung R&amp;D Institute China – Beijing**](https://research.samsung.com/src-b), serving as a Robotics Research Scientist (2022–2025) and later **Project Leader (PL)** (2025) leading bimanual dexterous VLA development for humanoid robots. Prior to industry, I was a Postdoctoral Research Assistant at the [University of Bristol](https://www.bristol.ac.uk/) and earned my Ph.D. in Robotics from the [University of Sheffield](https://www.sheffield.ac.uk/) as a recipient of the [RAIN](https://uomrobotics.com/collaborations/rain/) scholarship. Please see my [CV](/cv/) or reach out if you are interested in research collaborations or robotics discussions.
 
@@ -152,6 +152,7 @@ Previously, I spent three years at [**Samsung R&amp;D Institute China – Beijin
         </div>
       </div>
     </article>
+
   </div>
 </section>
 
@@ -205,6 +206,7 @@ Previously, I spent three years at [**Samsung R&amp;D Institute China – Beijin
         <p class="prior-summary">Generalizable transparent object reconstruction and 6-DoF grasp detection from active stereo RGB-D.</p>
       </div>
     </a>
+
   </div>
 </section>
 
